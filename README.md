@@ -218,16 +218,16 @@ Everyone hates creating an account just to convert a file or remove a background
 
 ## Related Lists
 
-- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - Free developer tools, no credit card required
-- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - Free AI tools that are not chatbots
-- [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - Free photos, icons, fonts and illustrations
-- [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - Browser extensions that are actually useful
-- [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - Free hosting for side projects
-- [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - Open-source alternatives to paid software
-- [awesome-github-profile-tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - Tools to make a great GitHub profile
-- [awesome-weekend-project-ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - Project ideas you can finish this weekend
-- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - Permanently free LLM APIs, no credit card required
-- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing models and tools
+- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 94 free developer tools, no credit card required
+- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 67 free AI tools that are not chatbots
+- [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - 46 free photos, icons, fonts and illustrations
+- [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - 58 browser extensions that are actually useful
+- [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - 41 free hosting services for side projects
+- [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - 57 open-source alternatives to paid software
+- [awesome-github-profile-tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - 45 tools to make a great GitHub profile
+- [awesome-weekend-project-ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - 46 project ideas you can finish this weekend
+- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 61 permanently free LLM APIs, no credit card required
+- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - 28 AI image editing models and tools
 
 ## Contributing
 
