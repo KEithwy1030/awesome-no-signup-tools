@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-193)]()
+[![Entries](https://img.shields.io/badge/entries-196)]()
 
-> No sign-up tools: 193 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 196 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 193 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 196 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create) (39)
 - [Convert and Fix](#convert-and-fix) (25)
-- [Quick Utilities](#quick-utilities) (129)
+- [Quick Utilities](#quick-utilities) (132)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -222,6 +222,9 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Vectra Games](https://vectragames.com/) | Play 12+ free 3D WebGL browser driving, physics sandbox and arcade games instantly on desktop or mobile with no sign-up and nothing to install |
 | [SameAgeAlive](https://sameagealive.com/) | Check how many people from your birth cohort are still alive today, your 366-day birthday rarity and global age percentile locally in the browser using UN WPP 2024 data, no sign-up |
 | [WattageGuide](https://wattageguide.com/) | Calculate simultaneous running watts and NEC motor starting surge watts across 66 household and jobsite appliances to size a generator in the browser, no sign-up |
+| [Kriptano Password Strength Checker](https://kriptano.com/en/password-strength-checker/) | Check a password's strength, crack time and whether it appears in 1B+ leaked passwords, all in your browser with nothing sent, free with no sign-up |
+| [Number to Words](https://qiyi.si/number-to-words/) | Spell numbers and cheque amounts in words in 13 languages, with ordinals and lakh and crore support, free in your browser with no sign-up |
+| [US Cash Change Converter](https://toolsmaya.com/tools/us-cash-change-coin-bill-breakdown-converter) | Work out the fewest US bills and coins for any change amount, with coin-roll counts and CSV export, free in your browser with no sign-up |
 
 ## Related Lists
 
