@@ -21,6 +21,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | Tool | What it does |
 | --- | --- |
 | [Photopea](https://www.photopea.com/) | Edit PSD files in the browser, no account |
+| [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) | Convert an image into a Minecraft block blueprint with material counts and a PNG reference. |
 | [Excalidraw](https://excalidraw.com/) | Hand-drawn style diagrams, starts instantly |
 | [SoundboardTap](https://soundboardtap.com/) | Build a 12-pad browser soundboard and export synthesized cues as WAV files without signing up. |
 | [tldraw](https://www.tldraw.com/) | A tiny whiteboard you can just open and draw on |
@@ -56,6 +57,8 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Audio Edit Lab](https://audioeditlab.com/) | 41 free in-browser audio tools - slowed and reverb, BPM and key finder, visualizer and more, no sign-up and no watermark |
 | [UltraTextGen](https://ultratextgen.com/) | Convert text into copyable Unicode styles for profiles and messages, free with ads and no sign-up |
 | [Fake Text Message Maker](https://faketextmessagemaker.com/) | Write a fictional phone chat and save it as a PNG or a typing MP4 with no watermark, free with no sign-up |
+| [frameyeet](https://frameyeet.com) | Turn a long gameplay recording or travel vlog into 9:16 shorts in your browser, no upload, no sign-up and no watermark |
+| [Trip Globe](https://esim.feivora.com/en/globe/?ref=nosignup) | Turn a typed route, geotagged photos or a boarding pass barcode into a 3D globe of your trip and save it as a vertical video, free with no sign-up, photos stay in the browser |
 
 ## Convert and Fix
 | Tool | What it does |
@@ -84,6 +87,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Filenoodle](https://filenoodle.com/) | Free browser-based PDF, image and everyday tools that process files locally, with no account and no ads |
 | [Zetrenoid](https://zetrenoid.com/) | Clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, no account needed |
 | [Devopics CSV to Excel](https://devopics.com/tools/csv-to-excel/) | Convert CSV to XLSX locally in the browser while preserving leading zeros and 16-digit IDs as text and neutralizing spreadsheet formulas, no sign-up |
+| [ImgAI Video to GIF](https://imgai.ai/video-to-gif) | Trim up to 12 seconds of MP4, MOV or WebM into a looping GIF and preview its size in the browser, without an upload or account. |
 
 
 ## Quick Utilities
@@ -216,19 +220,21 @@ Everyone hates creating an account just to convert a file or remove a background
 | [/slashutils](https://slashutils.com) | 70+ free browser tools for PDFs, finance, dev secrets and documents that run 100% locally, no sign-up, no uploads, works offline |
 | [WithCalculator](https://withcalculator.com/) | Free browser calculators for 3D print cost, filament length, selling price and clay shrinkage, with no sign-up |
 | [Vectra Games](https://vectragames.com/) | Play 12+ free 3D WebGL browser driving, physics sandbox and arcade games instantly on desktop or mobile with no sign-up and nothing to install |
+| [SameAgeAlive](https://sameagealive.com/) | Check how many people from your birth cohort are still alive today, your 366-day birthday rarity and global age percentile locally in the browser using UN WPP 2024 data, no sign-up |
+| [WattageGuide](https://wattageguide.com/) | Calculate simultaneous running watts and NEC motor starting surge watts across 66 household and jobsite appliances to size a generator in the browser, no sign-up |
 
 ## Related Lists
 
-- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - Free developer tools, no credit card required
-- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - Free AI tools that are not chatbots
-- [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - Free photos, icons, fonts and illustrations
-- [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - Browser extensions that are actually useful
-- [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - Free hosting for side projects
-- [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - Open-source alternatives to paid software
-- [awesome-github-profile-tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - Tools to make a great GitHub profile
-- [awesome-weekend-project-ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - Project ideas you can finish this weekend
-- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - Permanently free LLM APIs, no credit card required
-- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing models and tools
+- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 94 free developer tools, no credit card required
+- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 67 free AI tools that are not chatbots
+- [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - 46 free photos, icons, fonts and illustrations
+- [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - 58 browser extensions that are actually useful
+- [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - 41 free hosting services for side projects
+- [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - 57 open-source alternatives to paid software
+- [awesome-github-profile-tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - 45 tools to make a great GitHub profile
+- [awesome-weekend-project-ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - 46 project ideas you can finish this weekend
+- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 61 permanently free LLM APIs, no credit card required
+- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - 28 AI image editing models and tools
 
 ## Contributing
 
