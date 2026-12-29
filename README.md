@@ -56,6 +56,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Audio Edit Lab](https://audioeditlab.com/) | 41 free in-browser audio tools - slowed and reverb, BPM and key finder, visualizer and more, no sign-up and no watermark |
 | [UltraTextGen](https://ultratextgen.com/) | Convert text into copyable Unicode styles for profiles and messages, free with ads and no sign-up |
 | [Fake Text Message Maker](https://faketextmessagemaker.com/) | Write a fictional phone chat and save it as a PNG or a typing MP4 with no watermark, free with no sign-up |
+| [Trip Globe](https://esim.feivora.com/en/globe/?ref=nosignup) | Turn a typed route, geotagged photos or a boarding pass barcode into a 3D globe of your trip and save it as a vertical video, free with no sign-up, photos stay in the browser |
 
 ## Convert and Fix
 | Tool | What it does |
