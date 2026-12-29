@@ -21,6 +21,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | Tool | What it does |
 | --- | --- |
 | [Photopea](https://www.photopea.com/) | Edit PSD files in the browser, no account |
+| [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) | Convert an image into a Minecraft block blueprint with material counts and a PNG reference. |
 | [Excalidraw](https://excalidraw.com/) | Hand-drawn style diagrams, starts instantly |
 | [SoundboardTap](https://soundboardtap.com/) | Build a 12-pad browser soundboard and export synthesized cues as WAV files without signing up. |
 | [tldraw](https://www.tldraw.com/) | A tiny whiteboard you can just open and draw on |
