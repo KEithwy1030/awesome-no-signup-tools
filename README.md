@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-186)]()
+[![Entries](https://img.shields.io/badge/entries-189)]()
 
-> No sign-up tools: 186 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 189 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 186 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 189 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
-- [Edit and Create](#edit-and-create) (36)
-- [Convert and Fix](#convert-and-fix) (24)
-- [Quick Utilities](#quick-utilities) (126)
+- [Edit and Create](#edit-and-create) (39)
+- [Convert and Fix](#convert-and-fix) (25)
+- [Quick Utilities](#quick-utilities) (129)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -58,7 +58,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [UltraTextGen](https://ultratextgen.com/) | Convert text into copyable Unicode styles for profiles and messages, free with ads and no sign-up |
 | [Fake Text Message Maker](https://faketextmessagemaker.com/) | Write a fictional phone chat and save it as a PNG or a typing MP4 with no watermark, free with no sign-up |
 | [frameyeet](https://frameyeet.com) | Turn a long gameplay recording or travel vlog into 9:16 shorts in your browser, no upload, no sign-up and no watermark |
-| [Trip Globe](https://esim.feivora.com/en/globe/?ref=nosignup) | Turn a typed route, geotagged photos or a boarding pass barcode into a 3D globe of your trip and save it as a vertical video, free with no sign-up, photos stay in the browser |
+| [Trip Globe](https://esim.feivora.com/en/globe/) | Turn a typed route, geotagged photos or a boarding pass barcode into a 3D globe of your trip and save it as a vertical video, free with no sign-up, photos stay in the browser |
 
 ## Convert and Fix
 | Tool | What it does |
