@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-196)]()
+[![Entries](https://img.shields.io/badge/entries-197)]()
 
-> No sign-up tools: 196 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 197 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 196 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 197 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create) (39)
 - [Convert and Fix](#convert-and-fix) (25)
-- [Quick Utilities](#quick-utilities) (132)
+- [Quick Utilities](#quick-utilities) (133)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -93,6 +93,7 @@ Everyone hates creating an account just to convert a file or remove a background
 ## Quick Utilities
 | Tool | What it does |
 | --- | --- |
+| [Altworthy](https://altworthy.com/) | Find alternatives to Big Tech apps and compare ownership, licensing and price without an account |
 | [SpinWheelSocial](https://spinwheelsocial.com/) | Pick a participant from a class roster or a giveaway entrant on a custom wheel without creating an account. |
 | [GradeCalculator.top](https://gradecalculator.top/) | Calculate weighted course grades and final-exam score targets locally without an account. |
 | [temp-mail.org](https://temp-mail.org/) | A disposable inbox in one click |
