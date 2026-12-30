@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-139)]()
+[![Entries](https://img.shields.io/badge/entries-201)]()
 
-> No sign-up tools: 139 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 201 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 139 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 201 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
-- [Edit and Create](#edit-and-create) (26)
-- [Convert and Fix](#convert-and-fix) (21)
-- [Quick Utilities](#quick-utilities) (92)
+- [Edit and Create](#edit-and-create) (39)
+- [Convert and Fix](#convert-and-fix) (26)
+- [Quick Utilities](#quick-utilities) (136)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -21,8 +21,11 @@ Everyone hates creating an account just to convert a file or remove a background
 | Tool | What it does |
 | --- | --- |
 | [Photopea](https://www.photopea.com/) | Edit PSD files in the browser, no account |
+| [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) | Convert an image into a Minecraft block blueprint with material counts and a PNG reference. |
 | [Excalidraw](https://excalidraw.com/) | Hand-drawn style diagrams, starts instantly |
+| [SoundboardTap](https://soundboardtap.com/) | Build a 12-pad browser soundboard and export synthesized cues as WAV files without signing up. |
 | [tldraw](https://www.tldraw.com/) | A tiny whiteboard you can just open and draw on |
+| [KaomojiCopy](https://kaomojicopy.org/) | Assemble a Japanese text face or copy an existing one as Unicode text, without an account or credits |
 | [Remove.bg](https://www.remove.bg/) | Remove image backgrounds in one click |
 | [Coolors](https://coolors.co/) | Generate colour palettes instantly |
 | [GetResizer](https://getresizer.com) | Resize, compress and convert images fully in-browser - no upload, no account, no watermark |
@@ -46,6 +49,16 @@ Everyone hates creating an account just to convert a file or remove a background
 | [OnionSketch](https://onionsketch.com/) | Free 2D hand-drawn animation maker in the browser with onion skin and GIF or MP4 export, no account needed |
 | [Bingo Print Kit](https://www.bingoprintkit.com/) | Free custom bingo card generator for words or pictures with printable US Letter and A4 PDF export, no sign-up |
 | [Tablefern](https://tablefern.com/) | Free wedding seating chart planner with round, long and head tables, keep-apart rules, Excel/CSV import and printable charts and place cards, no sign-up, guest list stays in the browser |
+| [PolicyMint](https://policymint.pages.dev/) | Generate GDPR/CCPA privacy policies, terms of service, cookie notices and GDPR DPAs locally in the browser with HTML, Markdown and PDF export, no sign-up |
+| [CutPath Stencil Maker](https://rel8ble.github.io/cutpath/stencil-svg-for-cricut/) | Type text or drop a picture, adds the bridges that hold loose middles in place and saves an SVG or DXF in inches, free with no sign-up |
+| [ProjectionMaps Studio](https://projectionmaps.com/) | Fit pictures and video to a wall, box or house front for projection mapping and export a silent MP4, free in the browser with no sign-up |
+| [Paint Mixing Game](https://colormatchinggame.io/paint-mixing-game) | Subtractive 6-tube Kubelka-Munk browser paint mixer with 40 starter recipes, live Hex/CIELAB readouts, reverse Hex-to-paint solver, and RYB/HSL color wheel, free with no sign-up |
+| [DokSam](https://doksam.ru/) | Make a PDF invoice with a Russian GOST payment QR code, plus acts, contracts and receipts for self-employed workers in Russia, no sign-up, documents are generated in the browser |
+| [Audio Edit Lab](https://audioeditlab.com/) | 41 free in-browser audio tools - slowed and reverb, BPM and key finder, visualizer and more, no sign-up and no watermark |
+| [UltraTextGen](https://ultratextgen.com/) | Convert text into copyable Unicode styles for profiles and messages, free with ads and no sign-up |
+| [Fake Text Message Maker](https://faketextmessagemaker.com/) | Write a fictional phone chat and save it as a PNG or a typing MP4 with no watermark, free with no sign-up |
+| [frameyeet](https://frameyeet.com) | Turn a long gameplay recording or travel vlog into 9:16 shorts in your browser, no upload, no sign-up and no watermark |
+| [Trip Globe](https://esim.feivora.com/en/globe/) | Turn a typed route, geotagged photos or a boarding pass barcode into a 3D globe of your trip and save it as a vertical video, free with no sign-up, photos stay in the browser |
 
 ## Convert and Fix
 | Tool | What it does |
@@ -71,10 +84,19 @@ Everyone hates creating an account just to convert a file or remove a background
 | [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) | Convert SubRip (.srt) and WebVTT (.vtt) subtitles both ways, shift cue timestamps in milliseconds, auto-time plain scripts, extract HTML transcripts and plan WCAG 2.2 audio-description pauses in the browser, no sign-up |
 | [CarveRelief Lithophane Maker](https://carverelief.com/tools/lithophane-maker) | Turn a photo into a flat or curved lithophane and download the STL for 3D printing |
 | [Madosuite](https://madosuite.com) | 372 free file tools for PDF, images, video and Office that run in your browser, nothing uploaded, no sign-up |
+| [Filenoodle](https://filenoodle.com/) | Free browser-based PDF, image and everyday tools that process files locally, with no account and no ads |
+| [Zetrenoid](https://zetrenoid.com/) | Clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, no account needed |
+| [Devopics CSV to Excel](https://devopics.com/tools/csv-to-excel/) | Convert CSV to XLSX locally in the browser while preserving leading zeros and 16-digit IDs as text and neutralizing spreadsheet formulas, no sign-up |
+| [ImgAI Video to GIF](https://imgai.ai/video-to-gif) | Trim up to 12 seconds of MP4, MOV or WebM into a looping GIF and preview its size in the browser, without an upload or account. |
+| [TranscriptWorks](https://transcriptworks.com/subtitle-converter) | Free online subtitle converter for SRT, VTT, ASS, SBV, SUB, SMI, TTML, SCC, STL and more, with no sign-up. |
+
 
 ## Quick Utilities
 | Tool | What it does |
 | --- | --- |
+| [Altworthy](https://altworthy.com/) | Find alternatives to Big Tech apps and compare ownership, licensing and price without an account |
+| [SpinWheelSocial](https://spinwheelsocial.com/) | Pick a participant from a class roster or a giveaway entrant on a custom wheel without creating an account. |
+| [GradeCalculator.top](https://gradecalculator.top/) | Calculate weighted course grades and final-exam score targets locally without an account. |
 | [temp-mail.org](https://temp-mail.org/) | A disposable inbox in one click |
 | [wordcounter.net](https://wordcounter.net/) | Count words and characters as you type |
 | [Text Tool Shed](https://texttoolshed.com/) | Count words, clean pasted text and compare drafts in a browser without signing up |
@@ -88,6 +110,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Hookdeck Inspect](https://inspect.hookdeck.com) | Free webhook test URLs with no account |
 | [StagePeek](https://stagepeek.live/) | Preview 2D & 3D concert seat views across 201 venues, no sign-up |
 | [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed |
+| [Staila llms.txt Generator](https://staila.app/llms-txt-generator) | Enter a website and get an llms.txt file built from its sitemap, page titles and descriptions, free with no sign-up |
 | [UtilVox](https://utilvox.com/) | 170+ free online tools for PDF, image, calculator and developer tasks, no sign-up required |
 | [Ant Games](https://antgames.ai/) | Play 4 free original browser games (3D warship builder, bridge physics sim, arena brawler, space roguelite) instantly - no sign-up, nothing to install |
 | [Digit Foundry Tools](https://digitfoundry.co.uk/tools/) | Free browser SEO and website checker tools with no sign-up |
@@ -120,7 +143,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Health Vietnam](https://healthvietnam.com/en/tools) | Free browser-private clinical, nutrition, and lab-conversion calculators in 8 languages, no sign-up |
 | [Mondzeichen-Rechner](https://sternzeichenrechner.de/mondzeichen-berechnen) | Find the zodiac sign of the Moon for a date of birth, birth time optional, in German, no account |
 | [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) | Free browser tool to audit live robots.txt and /llms.txt access rules across 22 AI search and training crawlers (OAI-SearchBot, GPTBot, ClaudeBot, PerplexityBot), no sign-up required |
-| [NOVIP](https://novip.site/) | 102 free browser tools for students (PDF merge, ID-photo compression, grade calculators), Chinese UI, no sign-up, files processed locally |
+| [NOVIP](https://novip.site/) | 106 free browser tools for students (PDF merge, ID-photo compression, grade calculators), Chinese UI, no sign-up, files processed locally |
 | [FDA Label Maker](https://fdalabelmaker.com/) | Draft a US FDA-format Nutrition Facts label from nutrient values or a recipe and download it as PNG or PDF, free with no sign-up |
 | [RechnungCheck](https://checkxrechnung.com/) | Validate German XRechnung and ZUGFeRD e-invoices with the official KoSIT rules, free with no sign-up |
 | [SepaCheck](https://checksepa.com/) | Validate SEPA pain.001/pain.008 payment files and camt.053/054 statements, free with no sign-up |
@@ -168,18 +191,59 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Filz Online File Uploader](https://filz.io/file-upload) | Upload files or folders and get a shareable link, with up to 50 MB total for guests and links that expire after 72 hours |
 | [Stripe Fee Calculator](https://plandalf.com/tools/stripe-fee-calculator) | Shows the Stripe fee and effective rate for a payment, or what to charge to receive a set amount, in six regions |
 | [Gravel Calculator](https://gravel-calculator-six.vercel.app/) | Work out gravel in cubic yards, US tons and 0.5 cu ft bags from area and depth, free with no sign-up |
+| [Order Check](https://lz020316.github.io/order-check/) | Compare order and shipment CSV files by SKU, combine split shipments and export the discrepancies without uploading your files |
+| [True Cost Calculator](https://isitworthbuying.org/tools/true-cost-calculator/) | Compare sticker price, shipping, checkout upsells, annual fees, return-shipping risk, and 3-year ownership costs against retail alternatives in the browser, no sign-up |
+| [robbi.work](https://robbi.work) | Search jobs in 15 countries without an account, with links to the original ads |
+| [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) | Free US TikTok Shop fee calculator: 6% referral fee (5% fine jewelry/pre-owned) on item price plus buyer-paid shipping, creator commission, payout, profit and break-even per sale. No sign-up. Disclosure: I maintain this tool. |
+| [SimpleLedger Texas Justice Court Deadline Calculator](https://simpleledger-guides.pages.dev/kit-tools/texas-justice-court-deadline-calculator/) | Works out the answer, post-judgment motion and appeal dates for a Texas justice court case under TRCP 500-507, in the browser with no sign-up |
+| [LittleTool](https://littletool.com/) | Free browser-local tools for fiction and web serial authors - prose revision, word count, AO3 formatting, LitRPG calculators and name generators, no sign-up |
+| [Sofia Instagram Counter](https://www.sofia-post.com/en/tools/character-counter/instagram) | Count caption characters, hashtags and mentions against Instagram limits directly in the browser |
+| [efifi](https://efifi.com/) | Compare 2026 US after-tax yields of ETFs, T-bills and savings by state, income and filing status, no sign-up |
+| [SoundTestHQ Audio Quality Test](https://soundtesthq.com/audio-quality-test) | Inspect local WAV, FLAC, and MP3 files in browser RAM for peak dBFS, clipping, and 4096-pt FFT spectral cutoff (plus a blind A/B listening quiz) - no upload, no sign-up |
+| [The Audio Stuff Mic Test](https://theaudiostuff.com/tools/mic-test/) | Check a microphone before a call or recording: live level in dBFS, noise floor, clipping and mains hum, plus playback of a test take - nothing uploaded, no sign-up |
+| [RedactMint](https://redactmint.pages.dev/) | Redact emails, API keys, JWTs, credit cards, SSNs, logs and CSVs before pasting into ChatGPT or Claude, with local reversible restore - 100% in-browser, zero uploads, no sign-up |
+| [BuildingPermitAgent](https://buildingpermitagent.com/) | Plan review comment response template and a CSV checker that finds blank replies before a building permit resubmittal, no sign-up |
+| [QueryMint](https://querymint.pages.dev/) | Analyze Google Search Console, Ahrefs, Semrush or Bing CSV exports for keyword cannibalization, striking-distance CTR wins and topic clusters with CSV & Markdown fix plans - 100% in-browser, zero uploads, no sign-up |
+| [Firecrawl Keyless](https://www.firecrawl.dev/) | Search, scrape and interact with the web with no API key or account, free within a daily per-IP cap |
+| [MamaTool](https://mamatool.com/) | 50+ free browser tools for JSON, QR codes, passwords, PDFs and calculators, no sign-up, no daily limits, nothing uploaded |
+| [500ToolBox](https://www.500toolbox.com/) | 500+ free online tools for PDFs, images, video, text and developers, no sign-up, most run in the browser |
+| [RichSignal Futures Calculator](https://richsignal-kr.github.io/futures-calc/en/) | Free browser calculator for futures position sizing, estimated liquidation price, average entry and expectancy, no signup |
+| [Online Ctrl+H](https://ctrlh.pages.dev/) | Find and replace text in bulk with regex, match case and whole word, entirely in your browser, no account, no sign-up | 
+| [ToolBoro](https://www.toolboro.com) | 15 free client-side calculators and micro-tools for finance, health, text and developers, no sign-up, nothing uploaded |
+| [FreeToolZones](https://freetoolzones.com/) | 500 free browser tools for images, PDFs, text and calculators across 25 categories, no sign-up, no watermark |
+| [UtilOrb](https://utilorb.vercel.app/) | 55 free browser tools for PDFs, images, text and developers that run on your device, no sign-up, no uploads, no daily caps |
+| [BuzzerDeck Printable Trivia Answer Sheet](https://buzzerdeck.com/printable-trivia-answer-sheet) | Generate ink-saving US Letter and A4 team answer sheets and 16-team host score grids with instant PDF print or standalone HTML download, no account required. |
+| [InvoiceVan cleaning calculator](https://invoicevan.com/house-cleaning-cost-calculator) | Compare a standard clean with a move-out clean for the same home, no account, card or installation needed |
+| [DevPocketKnife](https://devpocketknife.com/) | Free browser tools for JSON, JWT, regex, images and PDFs, no sign-up, nothing uploaded, works offline |
+| [WenTool](https://daya82.github.io/wentool/) | 161 free bilingual browser tools for images, PDFs, text and developers, no sign-up, nothing uploaded |
+| [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) | Score any web page out of 100 across 31 on-page and technical SEO checks, with plain-English fixes and a shareable report, free, no sign-up |
+| [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) | Builds an AI agent permission matrix and approval policy for finance teams: what the agent may do alone, what needs a person's approval and amount limits, no sign-up |
+| [RFP IQ](https://rfpiq.ai/) | Turn an E-Rate district bid PDF or pasted text into a free Excel compliance checklist with no account; optional human review is paid |
+| [DevBench](https://www.devbench.co.in/) | 190+ free browser developer tools for JSON, JWT, regex, hashing and PDFs, no sign-up, nothing uploaded |
+| [/slashutils](https://slashutils.com) | 70+ free browser tools for PDFs, finance, dev secrets and documents that run 100% locally, no sign-up, no uploads, works offline |
+| [WithCalculator](https://withcalculator.com/) | Free browser calculators for 3D print cost, filament length, selling price and clay shrinkage, with no sign-up |
+| [Vectra Games](https://vectragames.com/) | Play 12+ free 3D WebGL browser driving, physics sandbox and arcade games instantly on desktop or mobile with no sign-up and nothing to install |
+| [SameAgeAlive](https://sameagealive.com/) | Check how many people from your birth cohort are still alive today, your 366-day birthday rarity and global age percentile locally in the browser using UN WPP 2024 data, no sign-up |
+| [WattageGuide](https://wattageguide.com/) | Calculate simultaneous running watts and NEC motor starting surge watts across 66 household and jobsite appliances to size a generator in the browser, no sign-up |
+| [Kriptano Password Strength Checker](https://kriptano.com/en/password-strength-checker/) | Check a password's strength, crack time and whether it appears in 1B+ leaked passwords, all in your browser with nothing sent, free with no sign-up |
+| [Number to Words](https://qiyi.si/number-to-words/) | Spell numbers and cheque amounts in words in 13 languages, with ordinals and lakh and crore support, free in your browser with no sign-up |
+| [US Cash Change Converter](https://toolsmaya.com/tools/us-cash-change-coin-bill-breakdown-converter) | Work out the fewest US bills and coins for any change amount, with coin-roll counts and CSV export, free in your browser with no sign-up |
+| [EasyTester](https://easytester.org/) | Test game controller buttons, sticks, triggers, vibration, and stick drift, plus sound, screens, and mice, free in the browser with no sign-up |
+| [AI Agency Cost Calculator](https://aiagencysearch.com/ai-agency-cost-calculator) | Estimate what an AI agency project costs from its hours, using hourly rates 95 agencies entered on their own listings, no sign-up |
+| [LinkedIn Post Preview by Quuu](https://quuu.co/tools/linkedin-post-preview) | Paste a draft to see roughly how it looks on LinkedIn, X, Facebook and Bluesky, with character counts. The draft stays in your browser. |
+
 ## Related Lists
 
-- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - Free developer tools, no credit card required
-- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - Free AI tools that are not chatbots
-- [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - Free photos, icons, fonts and illustrations
-- [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - Browser extensions that are actually useful
-- [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - Free hosting for side projects
-- [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - Open-source alternatives to paid software
-- [awesome-github-profile-tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - Tools to make a great GitHub profile
-- [awesome-weekend-project-ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - Project ideas you can finish this weekend
-- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - Permanently free LLM APIs, no credit card required
-- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing models and tools
+- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 94 free developer tools, no credit card required
+- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 67 free AI tools that are not chatbots
+- [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - 46 free photos, icons, fonts and illustrations
+- [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - 58 browser extensions that are actually useful
+- [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - 41 free hosting services for side projects
+- [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - 57 open-source alternatives to paid software
+- [awesome-github-profile-tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - 45 tools to make a great GitHub profile
+- [awesome-weekend-project-ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - 46 project ideas you can finish this weekend
+- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 61 permanently free LLM APIs, no credit card required
+- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - 28 AI image editing models and tools
 
 ## Contributing
 
