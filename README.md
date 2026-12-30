@@ -229,6 +229,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [US Cash Change Converter](https://toolsmaya.com/tools/us-cash-change-coin-bill-breakdown-converter) | Work out the fewest US bills and coins for any change amount, with coin-roll counts and CSV export, free in your browser with no sign-up |
 | [EasyTester](https://easytester.org/) | Test game controller buttons, sticks, triggers, vibration, and stick drift, plus sound, screens, and mice, free in the browser with no sign-up |
 | [AI Agency Cost Calculator](https://aiagencysearch.com/ai-agency-cost-calculator) | Estimate what an AI agency project costs from its hours, using hourly rates 95 agencies entered on their own listings, no sign-up |
+| [LinkedIn Post Preview by Quuu](https://quuu.co/tools/linkedin-post-preview) | Paste a draft to see roughly how it looks on LinkedIn, X, Facebook and Bluesky, with character counts. The draft stays in your browser. |
 
 ## Related Lists
 
